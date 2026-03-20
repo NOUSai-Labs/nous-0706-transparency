@@ -1,0 +1,6 @@
+a8d048202185cdf675f037e3c264168c4680e8d611cd7d82735f6aa4ce25fb93  engram-nous-haiku-formatfix-v1-full-r2.jsonl
+4e4502d21b617be78ca38772e16aceda10923d6ef6324b5c45c0a7ea81d21fef  engram-nous-haiku-formatfix-v1-full-r2.jsonl.eval-results-gpt-4o
+8a5f0e20f5c8c701d7d37f8a332ee8e62797afad7335c1eac59ec8f89d40ff54  engram-nous-haiku-formatfix-v1-full-r3.jsonl
+7dd900b23100e4031df33a27c8851caec4f10896566bdd877d00157b6de5d27d  engram-nous-haiku-formatfix-v1-full-r3.jsonl.eval-results-gpt-4o
+46547963eb23cf9736728b91a64100ad4a6fd4f997145eeaad83ac4c95014ac2  engram-nous-haiku-formatfix-v1-full.jsonl
+16865c472eb44d4348184e826f5d61e15ea0f9d5faeeebbff0f18777cf6c3f04  engram-nous-haiku-formatfix-v1-full.jsonl.eval-results-gpt-4o
